@@ -2,7 +2,6 @@
   <tr>
     <td width="55%" valign="top">
       <h3>baanbhaba</h3>
-      <p>Building software, tools, and whatever else catches my interest.</p>
       <p>
         <a href="https://github.com/baanbhaba?tab=repositories">Repositories</a>
       </p>
