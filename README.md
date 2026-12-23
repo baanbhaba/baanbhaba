@@ -18,7 +18,7 @@
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=baanbhaba&theme=github-dark&hide_border=true" alt="Activity Graph" width="100%" />
+      <img src="https://streak-stats.demolab.com?user=baanbhaba&theme=github-dark&hide_border=true" alt="GitHub Streak" width="100%" />
     </td>
   </tr>
 </table>
