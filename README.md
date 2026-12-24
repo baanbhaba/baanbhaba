@@ -2,8 +2,8 @@
 ┌──────────────────────────────────────────────────────────┐
 │ baanbhaba                                                │
 ├──────────────────────────────────────────────────────────┤
-│ Software developer focused on systems, tooling, and web  │
-│ applications.                                            │
+│ I do stuff                                               │ 
+│ yay                                                      │
 ├──────────────────────────────────────────────────────────┤
 │ Instagram : https://instagram.com/baanbhaba              │
 │ Linkedin : https://www.linkedin.com/in/baanbhaba         │
