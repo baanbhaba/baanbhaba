@@ -5,7 +5,8 @@
 │ Software developer focused on systems, tooling, and web  │
 │ applications.                                            │
 ├──────────────────────────────────────────────────────────┤
-│ GitHub   https://github.com/baanbhaba                    │
-│ Repos    https://github.com/baanbhaba?tab=repositories   │
+│ Instagram : https://instagram.com/baanbhaba              │
+│ Linkedin : https://www.linkedin.com/in/baanbhaba         │
+│ Email : anirbaanhaldar@proton.me                         │
 └──────────────────────────────────────────────────────────┘
 ```
